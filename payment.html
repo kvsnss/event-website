@@ -1,0 +1,28 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge"  />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title> Payment Form </title>
+    </head>
+<body>
+    <div class="container">
+        <h2>Payment Details</h2>
+        <form action="payment.php" method="POST">
+            <label for="name">Cardholder Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="cardnumber">Card Number:</label>
+            <input type="text" id="cardnumber" name="cardnumber" maxlength="16" required>
+
+            <label for="expiry">Expiry Date:</label>
+            <input type="text" id="expiry" name="expiry" placeholder="MM/YY" required>
+
+            <label for="cvv">CVV:</label>
+            <input type="password" id="cvv" name="cvv" maxlength="4" required>
+
+            <button type="submit">Pay Now</button>
+        </form>
+    </div>
+</body>

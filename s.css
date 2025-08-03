@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body  h4{
+    font-family:"Cambria, Cochin, Georgia, Times";
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header  h4{
+    background-color: #004aad;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.speakers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.speaker-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    margin: 20px;
+    width: 300px;
+    padding: 20px;
+    align-items: right;
+}
+
+.speaker-card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 10px;
+}
+
+.speaker-card h5 {
+    margin: 15px 0 5px;
+    color: #004aad;
+}
+
+.speaker-card .title {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: right;
+    color: #777;
+}
+
+.speaker-card .bio {
+    margin-top: 5px;
+    font-size: 0.95em;
+    line-height: 1em;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #eee;
+    font-size: 0.9em;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background: #fff;
+    max-width: 400px;
+    margin: 60px auto;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button  {
+    width: 100%;
+    padding: 12px;
+    background: #ff00d4;
+    color: #0ce63f;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
